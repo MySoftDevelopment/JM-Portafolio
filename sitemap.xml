@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://juanmolina.dev/</loc>
-        <lastmod>2026-12-25</lastmod>
+        <lastmod>2026-12-26</lastmod>
         <image:image><image:loc>https://juanmolina.dev/images/og-image.jpg</image:loc></image:image>
         <image:image><image:loc>https://juanmolina.dev/images/projects/inces.webp</image:loc></image:image>
         <image:image><image:loc>https://juanmolina.dev/images/projects/inces-app.webp</image:loc></image:image>
@@ -16,14 +16,14 @@
     </url>
     <url>
         <loc>https://juanmolina.dev/blog/</loc>
-        <lastmod>2026-12-25</lastmod>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://juanmolina.dev/servicios/revision-seguridad/</loc>
     </url>
     <url>
         <loc>https://juanmolina.dev/blog/categoria/seguridad/</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://juanmolina.dev/blog/categoria/ciberataques/</loc>
@@ -56,6 +56,10 @@
     </url>
     <url>
         <loc>https://juanmolina.dev/terminos/</loc>
+    </url>
+    <url>
+        <loc>https://juanmolina.dev/blog/anacron-puerta-trasera-debian-ubuntu-cve-2026-159651/</loc>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://juanmolina.dev/blog/ley-chips-ia-china-trump-controles-exportacion/</loc>
